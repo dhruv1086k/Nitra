@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: #f8eee0;
+  color: #3a2415;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+.label {
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #a87a3d;
+}
+.warm-bg {
+  background: linear-gradient(135deg, #f3e0c6, #e6c99e);
+}
+
+@keyframes swash {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.swash-draw {
+  stroke-dashoffset: 1;
+  animation: swash 1.8s cubic-bezier(0.22, 1, 0.36, 1) 0.9s forwards;
+}
