@@ -17,8 +17,8 @@ const badges = [
   { I: Gift, t: "Artisanal\nDesigns" },
 ];
 const cols = [
-  { n: "Necklaces", img: "col-necklaces.jpg" },
-  { n: "Earrings", img: "col-earrings.jpg" },
+  { n: "Necklaces", img: "/products/bestsellers/b9.jpeg" },
+  { n: "Earrings", img: "/products/bestsellers/b5.jpg" },
   { n: "Rings", img: "col-rings.jpg" },
   { n: "Bangles", img: "col-bangles.jpg" },
 ];

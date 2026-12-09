@@ -1,4 +1,4 @@
-// File: D:\Downloads\nitra\nitra\app\page.tsx
+// File: D:\Edigitify\main-proj\nitra\app\page.tsx
 import * as entry from '../../../app/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

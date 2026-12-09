@@ -9,7 +9,7 @@ export default function Newsletter() {
       <Img
         src="backdrop-newsletter.webp"
         alt="Carved wooden jewellery box with a white flower"
-        className="object-right"
+        className="object-right max-md:opacity-70"
       />
       <div className="relative mx-auto max-w-[1180px] px-5 py-12 md:px-14">
         <h2 className="font-serif text-3xl md:text-4xl">
