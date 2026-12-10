@@ -58,7 +58,10 @@ export default function Hero() {
       <div className="font-sans-m absolute left-[50px] top-[190px] hidden flex-col items-start text-[10px] tracking-widest text-[#4a2a14] lg:flex">
         {heroSlides.map((_, n) => (
           <div key={n} className="flex flex-col items-start">
-            <button onClick={() => setI(n)} className="flex h-4 w-6 items-center">
+            <button
+              onClick={() => setI(n)}
+              className="flex h-4 w-6 items-center"
+            >
               <span
                 className={`transition-all ${n === i ? "font-semibold" : "opacity-60"}`}
               >
@@ -66,12 +69,17 @@ export default function Hero() {
               </span>
             </button>
             {n < heroSlides.length - 1 && (
-              <span aria-hidden="true" className="flex h-6 w-6 items-center justify-center">
-                <span className={`block h-6 w-[2px] rounded-full transition-colors duration-300 ${
-                  (i === 0 && n === 0) || (i > 0 && n === 1)
-                    ? "bg-[#4a2a14]"
-                    : "bg-transparent"
-                }`} />
+              <span
+                aria-hidden="true"
+                className="flex h-6 w-6 items-center justify-center"
+              >
+                <span
+                  className={`block h-6 w-[2px] rounded-full transition-colors duration-300 ${
+                    (i === 0 && n === 0) || (i > 0 && n === 1)
+                      ? "bg-[#4a2a14]"
+                      : "bg-transparent"
+                  }`}
+                />
               </span>
             )}
           </div>
