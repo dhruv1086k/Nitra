@@ -55,7 +55,7 @@ export default function Hero() {
       <div className="absolute inset-0 bg-gradient-to-r from-[#f5dcc4]/80 via-[#f5dcc4]/25 to-transparent" />
 
       {/* slide index */}
-      <div className="font-sans-m absolute left-[50px] top-[190px] hidden flex-col items-start text-[10px] tracking-widest text-[#4a2a14] lg:flex">
+      {/* <div className="font-sans-m absolute left-[50px] top-[190px] hidden flex-col items-start text-[10px] tracking-widest text-[#4a2a14] lg:flex">
         {heroSlides.map((_, n) => (
           <div key={n} className="flex flex-col items-start">
             <button
@@ -84,9 +84,9 @@ export default function Hero() {
             )}
           </div>
         ))}
-      </div>
+      </div> */}
 
-      <div className="relative mx-auto flex h-full max-w-[1200px] items-center px-6 lg:pl-[70px]">
+      <div className="relative mx-auto flex h-full max-w-[1200px] items-center px-6">
         <div className="max-w-[620px] -translate-y-8">
           <AnimatePresence mode="wait">
             <motion.div
@@ -96,10 +96,7 @@ export default function Hero() {
               exit={{ opacity: 0, y: -20 }}
               transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
             >
-              <p className="font-sans-m mb-5 text-[9.5px] tracking-[0.24em] text-[#5b3b27]">
-                THE NYTRA HEIRLOOM COLLECTION
-              </p>
-              <h1 className="font-heading text-[clamp(2.55rem,5vw,4.5rem)] font-normal leading-[0.96] tracking-[-0.025em] text-[#2f1a0d]">
+              <h1 className="font-heading text-[clamp(2.55rem,5.5vw,6rem)] font-normal leading-[0.96] tracking-[-0.025em] text-[#2f1a0d]">
                 <span className="block">{s.pre}</span>
                 <em className="mt-1 block text-[#9a5a1e]">{s.em}</em>
               </h1>

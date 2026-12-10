@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, Fraunces, Poppins } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
+import "lenis/dist/lenis.css";
+import { ReactLenis } from "lenis/react";
 import StoreProvider from "@/components/Store";
 
 const serif = Cormorant_Garamond({ subsets: ["latin"], weight: ["400", "500", "600", "700"], style: ["normal", "italic"], variable: "--font-serif" });
@@ -23,7 +25,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${serif.variable} ${sans.variable} ${heading.variable} ${headingItalic.variable}`}>
-      <body><StoreProvider>{children}</StoreProvider></body>
+      <body>
+        <ReactLenis root options={{ lerp: 0.1, smoothWheel: true }}>
+          <StoreProvider>{children}</StoreProvider>
+        </ReactLenis>
+      </body>
     </html>
   );
 }

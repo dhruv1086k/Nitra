@@ -12,6 +12,7 @@ import { inr, products } from "@/lib/data";
 import { useStore } from "./Store";
 import SafeImg from "./SafeImg";
 import Reveal from "./Reveal";
+import HeadingLotus from "./HeadingLotus";
 
 export default function Favourites() {
   const row = useRef<HTMLDivElement>(null);
@@ -22,9 +23,7 @@ export default function Favourites() {
   return (
     <section id="favourites" className="mx-auto max-w-[1400px] px-5 pb-14 pt-8">
       <Reveal className="text-center">
-        <p className="font-sans-m text-[9.5px] tracking-[0.3em] text-[#4a2e1c]">
-          THE PIECES WE LOVE MOST
-        </p>
+        <div className="flex justify-center"><HeadingLotus /></div>
         <div className="mt-3 flex items-center justify-center gap-5">
           <span className="h-px w-16 bg-[#c9a070]" />
           <h2 className="font-heading text-[30px] text-[#2f1a0d]">
@@ -44,7 +43,7 @@ export default function Favourites() {
         </button>
         <div
           ref={row}
-          className="no-scrollbar flex flex-1 snap-x snap-mandatory gap-[9px] overflow-x-auto scroll-smooth"
+          className="no-scrollbar flex flex-1 touch-pan-x snap-x snap-mandatory gap-[9px] overflow-x-auto overscroll-x-contain scroll-smooth"
         >
           {products.map((p, n) => {
             const liked = wish.includes(p.id);
@@ -52,15 +51,14 @@ export default function Favourites() {
               <motion.article
                 key={p.id}
                 className="group relative w-[194px] shrink-0 snap-start overflow-hidden rounded-[10px] bg-[#f4e3d6] sm:w-[220px]"
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
+                initial={{ opacity: 0 }}
+                whileInView={{ opacity: 1 }}
                 viewport={{ once: true }}
                 transition={{
                   duration: 0.7,
                   delay: (n % 5) * 0.08,
                   ease: [0.22, 1, 0.36, 1],
                 }}
-                whileHover={{ y: -6 }}
               >
                 <div className="relative h-[176px] overflow-hidden bg-gradient-to-br from-[#e8cdb6] to-[#d3a98a] sm:h-[195px]">
                   <SafeImg
