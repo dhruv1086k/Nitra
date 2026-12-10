@@ -1,31 +1,47 @@
-import { Instagram, Youtube, Facebook } from "lucide-react";
-import Logo from "./Logo";
-const cols: [string, string[]][] = [
-  ["Shop", ["Earrings","Necklaces","Rings","Bangles","Bracelets & Anklets"]],
-  ["Collections", ["Bridal Collection","Traditional Collection","Modern Classics","Occasion Edit","New Arrivals"]],
-  ["About", ["Our Story","Craftsmanship","Hallmark & Certification","Care Guide"]],
-  ["Help", ["FAQs","Shipping & Delivery","Returns & Exchanges","Contact Us"]],
+"use client";
+import { Instagram, Facebook, Youtube, Mail, Phone, MapPin } from "lucide-react";
+import Reveal from "./Reveal";
+
+const cols = [
+  { h: "Shop", l: ["New Arrivals", "Necklaces", "Earrings", "Bangles", "Rings", "Bridal Sets"] },
+  { h: "Help", l: ["Track Order", "Shipping & Delivery", "Returns & Exchange", "Jewellery Care", "FAQs"] },
+  { h: "NYTRA", l: ["Our Story", "Craftsmanship", "Hallmark & Certification", "Contact Us"] },
 ];
+
 export default function Footer() {
   return (
-    <footer className="bg-ivory">
-      <div className="mx-auto grid max-w-[1180px] gap-8 px-5 py-10 md:grid-cols-[1.1fr_3fr_1fr] md:px-14">
-        <div className="flex items-start justify-center md:border-r md:border-line md:pr-8"><Logo /></div>
-        <div className="grid grid-cols-2 gap-6 md:grid-cols-4">
-          {cols.map(([h, ls]) => (
-            <div key={h}><h4 className="text-xs font-semibold">{h}</h4>
-              <ul className="mt-3 space-y-2 text-[11px] text-taupe">{ls.map((l) => <li key={l}><a href="#" className="hover:text-gold">{l}</a></li>)}</ul></div>
-          ))}
+    <footer className="bg-[#2b170b] text-[#e9d3bd]">
+      <Reveal className="mx-auto grid max-w-[1200px] gap-10 px-6 py-14 md:grid-cols-[1.4fr_1fr_1fr_1fr_1.3fr]">
+        <div>
+          <p className="font-serif-c text-[26px] tracking-[0.32em] text-[#fbefe4]">NYTRA</p>
+          <p className="font-sans-m mt-1 text-[8px] tracking-[0.3em] text-[#c9a98f]">JEWELS WITH A STORY</p>
+          <p className="font-sans-m mt-5 max-w-[250px] text-[12px] leading-relaxed text-[#cdb199]">Indian artistry, held close. Heirloom-inspired jewellery made to be worn, loved and passed on.</p>
+          <div className="mt-5 flex gap-3">
+            {[Instagram, Facebook, Youtube].map((I, n) => (
+              <a key={n} href="#" aria-label="Social" className="grid h-9 w-9 place-items-center rounded-full border border-[#6b4a35] transition hover:-translate-y-1 hover:border-[#e9c79c] hover:bg-[#e9c79c] hover:text-[#2b170b]"><I size={15} /></a>
+            ))}
+          </div>
         </div>
-        <div className="md:border-l md:border-line md:pl-8"><h4 className="text-xs font-semibold">Connect with Us</h4>
-          <div className="mt-4 flex gap-4 text-espresso">
-            <Instagram size={16} />
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><circle cx="12" cy="12" r="10"/><path d="M10 17l2-9a3 3 0 1 1 1 5.5M11 14l-1 4"/></svg>
-            <Youtube size={16} /><Facebook size={16} /></div></div>
-      </div>
-      <div className="mx-auto flex max-w-[1180px] flex-wrap items-center justify-between gap-2 border-t border-line px-5 py-4 text-[10px] text-taupe md:px-14">
-        <span>© 2026 NITRA Jewellery. All Rights Reserved.</span>
-        <span><a href="#">Privacy Policy</a><span className="mx-3">|</span><a href="#">Terms &amp; Conditions</a></span>
+        {cols.map((c) => (
+          <div key={c.h}>
+            <h4 className="font-heading mb-4 text-[12px] tracking-[0.22em] text-[#fbefe4]">{c.h.toUpperCase()}</h4>
+            <ul className="font-sans-m space-y-2.5 text-[12.5px]">
+              {c.l.map((x) => <li key={x}><a href="#" className="inline-block transition-all hover:translate-x-1 hover:text-white">{x}</a></li>)}
+            </ul>
+          </div>
+        ))}
+        <div className="font-sans-m space-y-3 text-[12.5px]">
+          <h4 className="font-heading mb-4 text-[12px] tracking-[0.22em] text-[#fbefe4]">VISIT & CONNECT</h4>
+          <p className="flex gap-3"><MapPin size={15} className="mt-0.5 shrink-0" />Jewellery House, Mall Road, Kanpur, Uttar Pradesh</p>
+          <p className="flex gap-3"><Phone size={15} />+91 98765 43210</p>
+          <p className="flex gap-3"><Mail size={15} />care@nytra.in</p>
+        </div>
+      </Reveal>
+      <div className="border-t border-[#47291a]">
+        <div className="font-sans-m mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-2 px-6 py-5 text-[11px] text-[#a78b74] md:flex-row">
+          <p>© {new Date().getFullYear()} NYTRA Jewels. All rights reserved.</p>
+          <p className="flex gap-5"><a href="#" className="hover:text-white">Privacy</a><a href="#" className="hover:text-white">Terms</a><a href="#" className="hover:text-white">Shipping Policy</a></p>
+        </div>
       </div>
     </footer>
   );

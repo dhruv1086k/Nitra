@@ -1,31 +1,29 @@
+import type { Metadata } from "next";
+import { Cormorant_Garamond, Fraunces, Poppins } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
-import Intro from "@/components/Intro";
-import { Cormorant_Garamond, Montserrat } from "next/font/google";
-const serif = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
-  variable: "--font-serif",
-});
-const sans = Montserrat({
-  subsets: ["latin"],
-  variable: "--font-sans",
+import StoreProvider from "@/components/Store";
+
+const serif = Cormorant_Garamond({ subsets: ["latin"], weight: ["400", "500", "600", "700"], style: ["normal", "italic"], variable: "--font-serif" });
+const sans = Poppins({ subsets: ["latin"], weight: ["300", "400", "500", "600"], variable: "--font-sans" });
+const heading = Fraunces({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-heading" });
+const headingItalic = localFont({
+  src: "../public/fonts/Mileast Italic.otf",
+  weight: "400",
+  style: "italic",
+  variable: "--font-heading-italic",
   display: "swap",
 });
-export const metadata = {
-  title: "NITRA — Fine Jewellery",
-  description: "Timeless craftsmanship, modern sensibility.",
+
+export const metadata: Metadata = {
+  title: "NYTRA — Jewels with a Story",
+  description: "Indian heirloom-inspired jewellery. Certified, hallmarked and made with love.",
 };
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${serif.variable} ${sans.variable}`}>
-      <body>
-        <Intro>{children}</Intro>
-      </body>
+    <html lang="en" className={`${serif.variable} ${sans.variable} ${heading.variable} ${headingItalic.variable}`}>
+      <body><StoreProvider>{children}</StoreProvider></body>
     </html>
   );
 }

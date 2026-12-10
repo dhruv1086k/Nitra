@@ -1,2 +1,7 @@
 node_modules
-.env
+.next
+out
+.env*
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
