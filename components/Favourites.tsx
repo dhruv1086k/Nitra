@@ -27,7 +27,7 @@ export default function Favourites() {
         <div className="mt-3 flex items-center justify-center gap-5">
           <span className="h-px w-16 bg-[#c9a070]" />
           <h2 className="font-heading text-[30px] text-[#2f1a0d]">
-            NYTRA <em className="text-[#9a5a1e]">Favourites</em>
+            Nitra <em className="text-[#9a5a1e]">Favourites</em>
           </h2>
           <span className="h-px w-16 bg-[#c9a070]" />
         </div>

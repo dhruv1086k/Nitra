@@ -80,7 +80,7 @@ export default function Header() {
             />
             <span className="text-left">
               <span className="font-serif-c block font-bold text-[24px] tracking-[0.15em] text-[#3a2112]">
-                NYTRA
+                Nitra
               </span>
               <span className="font-sans-m mt-1 block text-[7px] tracking-[0.3em] text-[#6b4a35]">
                 JEWELS WITH A STORY

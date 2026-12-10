@@ -18,7 +18,7 @@ const headingItalic = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "NYTRA — Jewels with a Story",
+  title: "Nitra — Jewels with a Story",
   description: "Indian heirloom-inspired jewellery. Certified, hallmarked and made with love.",
 };
 

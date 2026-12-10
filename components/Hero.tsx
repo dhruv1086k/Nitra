@@ -47,7 +47,7 @@ export default function Hero() {
         >
           <SafeImg
             src={s.img}
-            alt="NYTRA heirloom collection"
+            alt="Nitra heirloom collection"
             className="h-full w-full object-cover object-[70%_center]"
           />
         </motion.div>

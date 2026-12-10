@@ -18,12 +18,12 @@ export default function StoreProvider({ children }: { children: React.ReactNode 
 
   useEffect(() => {
     try {
-      setBag(JSON.parse(localStorage.getItem("nytra-bag") || "[]"));
-      setWish(JSON.parse(localStorage.getItem("nytra-wish") || "[]"));
+      setBag(JSON.parse(localStorage.getItem("Nitra-bag") || "[]"));
+      setWish(JSON.parse(localStorage.getItem("Nitra-wish") || "[]"));
     } catch {}
   }, []);
-  useEffect(() => { localStorage.setItem("nytra-bag", JSON.stringify(bag)); }, [bag]);
-  useEffect(() => { localStorage.setItem("nytra-wish", JSON.stringify(wish)); }, [wish]);
+  useEffect(() => { localStorage.setItem("Nitra-bag", JSON.stringify(bag)); }, [bag]);
+  useEffect(() => { localStorage.setItem("Nitra-wish", JSON.stringify(wish)); }, [wish]);
 
   const toast = useCallback((m: string) => {
     setMsg(m);
