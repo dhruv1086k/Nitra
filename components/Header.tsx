@@ -72,7 +72,7 @@ export default function Header() {
 
           <a href="#" className="group flex items-center gap-2 leading-none">
             <Image
-              src="/images/logo.png"
+              src="/images/logo.webp"
               alt=""
               width={34}
               height={40}

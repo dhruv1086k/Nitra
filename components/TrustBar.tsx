@@ -3,10 +3,10 @@ import Image from "next/image";
 import Reveal from "./Reveal";
 
 const items = [
-  { img: "/images/trust-quality.png", t: "Certified Quality", s: "Hallmarked & trusted" },
-  { img: "/images/trust-artistry.png", t: "Indian Artistry", s: "Inspired by tradition" },
-  { img: "/images/trust-delivery.png", t: "Thoughtful Delivery", s: "Carefully packed, with love" },
-  { img: "/images/trust-returns.png", t: "Easy Returns", s: "Within 10 days" },
+  { img: "/images/trust-quality.webp", t: "Certified Quality", s: "Hallmarked & trusted" },
+  { img: "/images/trust-artistry.webp", t: "Indian Artistry", s: "Inspired by tradition" },
+  { img: "/images/trust-delivery.webp", t: "Thoughtful Delivery", s: "Carefully packed, with love" },
+  { img: "/images/trust-returns.webp", t: "Easy Returns", s: "Within 10 days" },
 ];
 
 export default function TrustBar() {
